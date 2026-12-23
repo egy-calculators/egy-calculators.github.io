@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://egy-calculators.github.io/sitemap.xml

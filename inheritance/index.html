@@ -1,0 +1,149 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>حاسبة المواريث | حاسبات مصرية</title><meta name="description" content="حاسبة المواريث الشرعية: الفروض والتعصيب والعول والرد حسب القرآن والسنة وقانون المواريث المصري"><link rel="stylesheet" href="/style.css"><link rel="canonical" href="https://egy-calculators.github.io/inheritance/"><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0f766e"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2174858295250613" crossorigin="anonymous"></script></head><body><header><a class="home" href="/">حاسبات مصرية</a><h1>⚖️ حاسبة المواريث</h1><p>حاسبات مصرية مجانية</p></header><main><a class="back" href="/">← كل الحاسبات</a><div class="box"><div class="adv"><b>تنبيه:</b> النتيجة تقديرية للاسترشاد فقط. لو حالتك خاصة أو معقدة، أو قبل تقسيم أو إخراج مبلغ فعلي، اسأل <a href="https://www.dar-alifta.org/ar/" target="_blank" rel="noopener">دار الإفتاء المصرية</a> أو محكمة الأسرة.</div><div class="warn"><b>تنبيه مهم:</b> هذه الحاسبة للاسترشاد وتغطي الحالات الشائعة فقط. التقسيم الشرعي والقانوني النهائي يحدده <b>دار الإفتاء المصرية أو محكمة الأسرة</b>، خاصة في الحالات المركبة.</div><div class="fld"><label for="t">قيمة التركة (جنيه)</label><input id="t" type="number" min="0" value="1000000"></div><div class="two"><div class="fld"><label for="funeral">تجهيز ودفن وديون (جنيه)</label><input id="funeral" type="number" min="0" value="0"></div><div class="fld"><label for="will">وصية (جنيه، حتى الثلث)</label><input id="will" type="number" min="0" value="0"></div></div><h3 class="gt">الزوج / الزوجة</h3><div class="gr"><div class="fld"><label for="h">زوج (٠ أو ١)</label><input id="h" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="w">زوجات (عدد، حتى ٤)</label><input id="w" type="number" min="0" value="1" inputmode="numeric"></div></div><h3 class="gt">الأبناء</h3><div class="gr"><div class="fld"><label for="s">أبناء ذكور</label><input id="s" type="number" min="0" value="2" inputmode="numeric"></div><div class="fld"><label for="d">بنات</label><input id="d" type="number" min="0" value="1" inputmode="numeric"></div><div class="fld"><label for="gs">أبناء ابن (أحفاد ذكور)</label><input id="gs" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="gd">بنات ابن (حفيدات)</label><input id="gd" type="number" min="0" value="0" inputmode="numeric"></div></div><h3 class="gt">الوالدان والأجداد</h3><div class="gr"><div class="fld"><label for="f">أب (٠ أو ١)</label><input id="f" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="m">أم (٠ أو ١)</label><input id="m" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="gf">جد لأب</label><input id="gf" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="gmm">جدة لأم</label><input id="gmm" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="gmp">جدة لأب</label><input id="gmp" type="number" min="0" value="0" inputmode="numeric"></div></div><h3 class="gt">الإخوة والأخوات</h3><div class="gr"><div class="fld"><label for="fb">إخوة أشقاء</label><input id="fb" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="fs">أخوات شقيقات</label><input id="fs" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="pb">إخوة لأب</label><input id="pb" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="ps">أخوات لأب</label><input id="ps" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="mb">إخوة لأم (ذكور)</label><input id="mb" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="ms">أخوات لأم</label><input id="ms" type="number" min="0" value="0" inputmode="numeric"></div></div><h3 class="gt">العصبات الأبعد</h3><div class="gr"><div class="fld"><label for="fnep">أبناء أخ شقيق</label><input id="fnep" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="pnep">أبناء أخ لأب</label><input id="pnep" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="fun">أعمام أشقاء لأب</label><input id="fun" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="pun">أعمام لأب</label><input id="pun" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="fco">أبناء عم شقيق</label><input id="fco" type="number" min="0" value="0" inputmode="numeric"></div><div class="fld"><label for="pco">أبناء عم لأب</label><input id="pco" type="number" min="0" value="0" inputmode="numeric"></div></div><button onclick="c()">احسب</button><div class="res" id="r">أدخل الورثة ثم اضغط احسب.</div><div class="note"><b>ما تغطيه الحاسبة:</b> الزوج/الزوجات، الأبناء والبنات، أبناء الابن وبناته، الأب والأم، الجد لأب، الجدات، الإخوة والأخوات (أشقاء/لأب/لأم)، أبناء الإخوة، الأعمام وأبناء الأعمام، مع الحجب والتعصيب والعول والرد والعمريتين، وخصم الديون والوصية (الوصية لا تزيد على الثلث لغير الوارث).<br><b>ما لا تغطيه:</b> الوصية الواجبة للأحفاد، ذوو الأرحام، المفقود والحمل والخنثى، اختلاف الدين أو القتل، أبناء الأحفاد والأجداد الأبعد، الجد مع الأخوات فقط، والجد مع الأشقاء والإخوة لأب معًا. في هذه الحالات تظهر رسالة "استشر دار الإفتاء".<br><b>المرجع:</b> آيات المواريث <a href="https://quran.com/4/11">النساء ١١</a> و<a href="https://quran.com/4/12">النساء ١٢</a> و<a href="https://quran.com/4/176">النساء ١٧٦</a>، وحديث "ألحقوا الفرائض بأهلها فما بقي فلأولى رجل ذكر" (رواه البخاري ومسلم)، وقانون المواريث المصري رقم ٧٧ لسنة ١٩٤٣ (مثل المادة ٢٢ في الجد مع الإخوة والمادة ٣٠ في الرد).<br>الأحكام تتبع الرأي الشائع والمعمول به في مصر، وقد تختلف المذاهب في مسائل مثل المشتركة والجد مع الإخوة.</div></div><div class="box info"><h2>عن حاسبة الميراث</h2><p>الحاسبة بتوضح التقسيم في الحالات الشائعة بحسب الفرائض في القرآن الكريم وقانون المواريث المصري. لكل حالة تفاصيل قد تغير النتيجة (وصية، دين، موانع الإرث)، فالتقسيم النهائي تحدده المحكمة أو دار الإفتاء.</p><div class="rel">حاسبات أخرى: <a href="/zakat/">حاسبة زكاة المال</a><a href="/gold-zakat/">حاسبة زكاة الذهب</a><a href="/percentage/">حاسبة النسبة المئوية</a></div></div><div class="box info"><h2>المعادلة</h2><div class="fm ar">الزوجة مع وجود فرع وارث = ١/٨ من التركة<br>الباقي للأبناء: للذكر مثل حظ الأنثيين</div><h2>مثال محلول</h2><div class="ex">تركة ١٬٠٠٠٬٠٠٠ ج، زوجة وولدان وبنت (بعد الدين والوصية): الزوجة ١/٨ = ١٢٥٬٠٠٠ ج. الباقي ٨٧٥٬٠٠٠ ج يتقسم على ٥ أسهم (٢+٢+١) فالسهم ١٧٥٬٠٠٠ ج: كل ولد <b>٣٥٠٬٠٠٠ ج</b> والبنت <b>١٧٥٬٠٠٠ ج</b>.</div><h2>أسئلة شائعة</h2><div class="faq"><details><summary>يتخصم إيه قبل التقسيم؟</summary><p>تجهيز الميت ودفنه، ثم الديون، ثم الوصية في حدود الثلث. الباقي هو اللي بيتقسم.</p></details><details><summary>هل الحاسبة تصلح للحالات المعقدة؟</summary><p>هي للحالات الشائعة. الحالات المركبة يحددها دار الإفتاء أو محكمة الأسرة.</p></details><details><summary>لو معنديش أبناء؟</summary><p>أدخل الورثة الموجودين بس (إخوة، أب، أم...) والحاسبة بتطبق الحجب.</p></details><details><summary>هل النتيجة ملزمة؟</summary><p>لأ، للاسترشاد فقط. الحصر الرسمي بيتم من المحكمة.</p></details></div><div class="upd">آخر تحديث للصفحة: ٤ ديسمبر ٢٠٢٦</div></div><!-- enrich-v1 --><div class="box info" id="explain"><h2>الميراث: الفرائض وحالات التقسيم</h2><p>الحاسبة بتطبق الفرائض في الحالات الشائعة: أصحاب الفروض الثابتة (نص، ربع، ثمن، ثلث، سدس) بياخدوا نصيبهم الأول، والباقي بيروح للعصبة زي الابن. الحاسبة بتطلع نصيب كل وارث بالجنيه وبالنسبة، وبتبيّن لو فيه حالة عول أو حجب.</p><div class="fm">نصيب كل وارث = التركة × الفرض
+الباقي بعد الفروض = للعصبة</div><div class="ex"><b>مثال بالأرقام:</b> تركة ١٠٠٬٠٠٠ جنيه، والورثة زوجة وأم وابن: الزوجة ١/٨ = ١٢٬٥٠٠، الأم ١/٦ = ١٦٬٦٦٦٫٦٧، والابن الباقي ٧٠٬٨٣٣٫٣٣ جنيه.</div><h3>ملاحظات مهمة</h3><ul><li>التركة بتتوزع بعد سداد الديون والوصية في حدود الثلث، والحاسبة مش بتخصم الحاجات دي.</li><li>في حالات كتير (وصية، حمل، غياب وارث، موانع إرث) لازم مراجعة دار الإفتاء أو المحكمة، والنتيجة هنا استرشادية.</li></ul><div class="faq"><h3>أسئلة شائعة</h3><details><summary>الحاسبة بتغطي كل الحالات؟</summary><p>لأ، الحالات الشائعة بس. الحالات المعقدة محتاجة فتوى أو حكم قضائي.</p></details><details><summary>الوصية بتتخصم الأول؟</summary><p>أيوه، الوصية لغير وارث في حدود ثلث التركة بتتخصم قبل التقسيم، والحاسبة مش بتعمل ده.</p></details><details><summary>لو فيه ديون على المتوفى؟</summary><p>الديون بتتسدد قبل التقسيم، فاطرحها من التركة قبل ما تدخل الأرقام.</p></details></div></div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الحاسبة بتغطي كل الحالات؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، الحالات الشائعة بس. الحالات المعقدة محتاجة فتوى أو حكم قضائي."}}, {"@type": "Question", "name": "الوصية بتتخصم الأول؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، الوصية لغير وارث في حدود ثلث التركة بتتخصم قبل التقسيم، والحاسبة مش بتعمل ده."}}, {"@type": "Question", "name": "لو فيه ديون على المتوفى؟", "acceptedAnswer": {"@type": "Answer", "text": "الديون بتتسدد قبل التقسيم، فاطرحها من التركة قبل ما تدخل الأرقام."}}]}</script><div class="share"><a class="wa" href="https://wa.me/?text=%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20https%3A%2F%2Fegy-calculators.github.io%2F" target="_blank" rel="noopener">شارك الموقع على واتساب</a></div></main><footer>النتائج تقديرية للاسترشاد فقط. <a href="/about/">عن الموقع</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">الخصوصية</a> · <a href="/terms/">شروط الاستخدام</a></footer><script>const f=n=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2});const $=i=>document.getElementById(i);function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
+function F(n,d){d=d===undefined?1:d;if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;return{n:n/g,d:d/g}}
+const add=(a,b)=>F(a.n*b.d+b.n*a.d,a.d*b.d),sub=(a,b)=>F(a.n*b.d-b.n*a.d,a.d*b.d),mul=(a,b)=>F(a.n*b.n,a.d*b.d),div=(a,b)=>F(a.n*b.d,a.d*b.n);
+const Z=F(0),ONE=F(1),cmp=(a,b)=>a.n*b.d-b.n*a.d,val=a=>a.n/a.d;
+function inherit(h){
+ const g=k=>Math.max(0,Math.floor(+h[k]||0));
+ const H=Math.min(1,g('h')),W=Math.min(4,g('w'));
+ let s=g('s'),d=g('d'),gs=g('gs'),gd=g('gd'),f=Math.min(1,g('f')),m=Math.min(1,g('m')),gf=Math.min(1,g('gf')),gmm=Math.min(1,g('gmm')),gmp=Math.min(1,g('gmp'));
+ let fb=g('fb'),fs=g('fs'),pb=g('pb'),ps=g('ps'),mb=g('mb'),ms=g('ms'),fnep=g('fnep'),pnep=g('pnep'),fun=g('fun'),pun=g('pun'),fco=g('fco'),pco=g('pco');
+ const notes=[],out={rows:[],notes,unsupported:null,mode:'normal'};
+ if(H&&W){out.unsupported='لا يمكن أن يكون هناك زوج وزوجة معًا';return out}
+ // blocking
+ if(s){gs=0}
+ if(s||(d>=2&&!gs)){gd=0}
+ if(f){gf=0;gmp=0}
+ if(m){gmm=0;gmp=0}
+ const hasDesc=s||d||gs||gd,maleDesc=s||gs,femDesc=d||gd;
+ if(maleDesc||f){fb=fs=pb=ps=0}
+ if(hasDesc||f||gf){mb=ms=0}
+ if(fb){pb=ps=0}
+ // full sister asaba with female descendants blocks paternal siblings
+ const fsAsaba=!fb&&fs&&femDesc&&!maleDesc&&!gf;
+ if(fsAsaba){pb=ps=0}
+ if(!pb&&fs>=2&&!fb){ps=0}
+ if(s||gs||f||gf||fb||pb||(!fb&&!pb&&(fs||ps)&&femDesc)){fnep=pnep=0}
+ if(fnep){pnep=0}
+ if(s||gs||f||gf||fb||pb||fnep||pnep||((fs||ps)&&femDesc)){fun=pun=0}
+ if(fun){pun=0}
+ if(s||gs||f||gf||fb||pb||fnep||pnep||fun||pun||((fs||ps)&&femDesc)){fco=pco=0}
+ if(fco){pco=0}
+ const sibCount=fb+fs+pb+ps+mb+ms;
+ const items=[];// {key,label,count,fixed:F,asabaGroup}
+ const fixed={};
+ let spouseShare=Z;
+ if(H){spouseShare=hasDesc?F(1,4):F(1,2);fixed.h=spouseShare}
+ if(W){spouseShare=hasDesc?F(1,8):F(1,4);fixed.w=spouseShare}
+ if(m){if(hasDesc||sibCount>=2)fixed.m=F(1,6);else if((H||W)&&f){fixed.m=div(sub(ONE,spouseShare),F(3));notes.push('مسألة العمريتين: للأم ثلث الباقي بعد نصيب الزوج/الزوجة')}else fixed.m=F(1,3)}
+ if(f||gf){const k=f?'f':'gf';if(maleDesc)fixed[k]=F(1,6);else if(femDesc)fixed[k]=F(1,6);}
+ const gm=gmm+gmp;if(gm)fixed.gm=F(1,6);
+ if(!s&&d){fixed.d=d===1?F(1,2):F(2,3)}
+ if(gd&&!gs){if(!d)fixed.gd=gd===1?F(1,2):F(2,3);else if(d===1)fixed.gd=F(1,6)}
+ if(!gf&&!fsAsaba){
+  if(fs&&!fb){fixed.fs=fs===1?F(1,2):F(2,3)}
+  if(ps&&!pb&&!fsAsaba){
+   if(!fs)fixed.ps=ps===1?F(1,2):F(2,3);else if(fs===1)fixed.ps=F(1,6);
+  }
+ }
+ if(!gf&&fs&&!fb&&femDesc&&!maleDesc){/* asaba, no fixed */}
+ if(!gf&&!fs&&ps&&!pb&&femDesc&&!maleDesc){delete fixed.ps}
+ if(mb+ms){fixed.mm=(mb+ms)===1?F(1,6):F(1,3)}
+ // grandfather with siblings
+ let gfSpecial=null;
+ if(gf&&(fb+fs+pb+ps)>0){
+  if(!(fb+pb)){out.unsupported='الجد مع الأخوات فقط (بدون إخوة ذكور): حالة تختلف فيها الآراء وتحتاج دار الإفتاء أو المحكمة';return out}
+  if((fb+fs)&&(pb+ps)){out.unsupported='الجد مع إخوة أشقاء وإخوة لأب معًا (مسألة المعادّة): تحتاج دار الإفتاء أو المحكمة';return out}
+  gfSpecial=true;
+ }
+ // sum of fixed excluding gf when special
+ let sum=Z;for(const k in fixed){const mult=({h:1,w:1,m:1,f:1,gf:1,gm:1,d:1,gd:1,fs:1,ps:1,mm:1})[k];sum=add(sum,fixed[k])}
+ let gfShare=null;
+ if(gfSpecial){
+  let others=Z;for(const k in fixed){if(k!=='gf'&&k!=='fs'&&k!=='ps')others=add(others,fixed[k])}
+  delete fixed.gf;delete fixed.fs;delete fixed.ps;
+  let R=sub(ONE,others);
+  if(cmp(R,Z)<=0||cmp(R,F(1,6))<0){out.unsupported='الباقي بعد أصحاب الفروض أقل من السدس مع الجد والإخوة: حالة خاصة (عول) تحتاج المحكمة';return out}
+  const units=2+2*(fb+pb)+(fs+ps);
+  const mq=div(mul(R,F(2)),F(units));
+  gfShare=cmp(mq,F(1,6))>=0?mq:F(1,6);
+  const rest=sub(R,gfShare);
+  fixed.gf=gfShare;
+  out.gfNote=cmp(mq,F(1,6))>=0?'الجد يقاسم الإخوة كأخ (م ٢٢ قانون المواريث)':'المقاسمة تنقص الجد عن السدس فله السدس فرضًا (م ٢٢)';
+  notes.push(out.gfNote);
+  var sibRest=rest,sibUnits=2*(fb+pb)+(fs+ps);
+ }
+ let total=Z;for(const k in fixed)total=add(total,fixed[k]);
+ const shares={};// key -> fraction of estate (group total)
+ for(const k in fixed)shares[k]=fixed[k];
+ if(sibRest){const key=fb?'fb':'pb';const skey=fb?'fs':'ps';
+  const per=div(sibRest,F(sibUnits));
+  if(fb+pb)shares[key+'_asaba']=mul(per,F(2*(fb+pb)));
+  if(fs+ps)shares[skey+'_asaba']=mul(per,F(fs+ps));
+  total=ONE;
+ }
+ // awl
+ if(cmp(total,ONE)>0){out.mode='awl';notes.push('عول: مجموع الفروض زاد على الواحد ('+total.n+'/'+total.d+') فتُخفَّض الأنصبة بنسبة واحدة');for(const k in shares)shares[k]=div(shares[k],total);total=ONE}
+ else if(cmp(total,ONE)<0&&!sibRest){
+  const rem=sub(ONE,total);
+  // asaba chain
+  let level=null;
+  if(s)level={keys:{s:2,d:1}};
+  else if(gs)level={keys:{gs:2,gd:1}};
+  else if(f&&!(s||gs))level={keys:{f:1}};
+  else if(gf)level={keys:{gf:1}};
+  else if(fb)level={keys:{fb:2,fs:1}};
+  else if(fsAsaba)level={keys:{fs:1}};
+  else if(pb)level={keys:{pb:2,ps:1}};
+  else if(!fs&&ps&&femDesc&&!maleDesc)level={keys:{ps:1}};
+  else if(fnep)level={keys:{fnep:1}};else if(pnep)level={keys:{pnep:1}};
+  else if(fun)level={keys:{fun:1}};else if(pun)level={keys:{pun:1}};
+  else if(fco)level={keys:{fco:1}};else if(pco)level={keys:{pco:1}};
+  const cnt={s,d,gs,gd,f,gf,fb,fs,pb,ps,fnep,pnep,fun,pun,fco,pco};
+  if(level){
+   let units=0;for(const k in level.keys)units+=level.keys[k]*cnt[k];
+   if(units>0){for(const k in level.keys){if(!cnt[k])continue;const part=div(mul(rem,F(level.keys[k]*cnt[k])),F(units));shares[k+'_asaba']=part}
+    out.mode='asaba'}
+   // father/gf with fixed 1/6 plus asaba
+  }else{
+   // radd
+   const rk=Object.keys(fixed).filter(k=>k!=='h'&&k!=='w');
+   if(rk.length){let rs=Z;rk.forEach(k=>rs=add(rs,fixed[k]));rk.forEach(k=>{shares[k]=add(shares[k],div(mul(rem,fixed[k]),rs))});out.mode='radd';notes.push('رد: بقي من التركة جزء ولا يوجد عاصب، فيُرد على أصحاب الفروض غير الزوجين بنسبة فروضهم (م ٣٠ قانون المواريث)')}
+   else if(H||W){shares[H?'h':'w']=ONE;out.mode='radd';notes.push('رد على الزوج/الزوجة لعدم وجود غيره (م ٣٠ قانون المواريث)')}
+   else{out.unsupported='لا يوجد وارث من الفئات المدخلة. الباقي لذوي الأرحام أو بيت المال: استشر دار الإفتاء أو المحكمة';return out}
+  }
+ }
+ if(!Object.keys(shares).length){out.unsupported='لا يوجد وارث من الفئات المدخلة: استشر دار الإفتاء أو المحكمة';return out}
+ // merge asaba into keys for display
+ const label={h:'الزوج',w:'الزوجة/الزوجات',m:'الأم',f:'الأب',gf:'الجد لأب',gm:'الجدة/الجدات',d:'البنات',s:'الأبناء',gs:'أبناء الابن',gd:'بنات الابن',fb:'الأشقاء الذكور',fs:'الشقيقات',pb:'الإخوة لأب',ps:'الأخوات لأب',mm:'الإخوة لأم',fnep:'أبناء الأخ الشقيق',pnep:'أبناء الأخ لأب',fun:'الأعمام الأشقاء لأب',pun:'الأعمام لأب',fco:'أبناء العم الشقيق',pco:'أبناء العم لأب'};
+ const count={h:H,w:W,m,f,gf,gm,d,s,gs,gd,fb,fs,pb,ps,mm:mb+ms,fnep,pnep,fun,pun,fco,pco};
+ const order=['h','w','s','d','gs','gd','f','m','gf','gm','fb','fs','pb','ps','mm','fnep','pnep','fun','pun','fco','pco'];
+ const rows=[];
+ const merged={};
+ for(const k in shares){const base=k.replace('_asaba','');merged[base]=merged[base]?add(merged[base],shares[k]):shares[k]}
+ // father/grandfather also appear if fixed only
+ order.forEach(k=>{if(merged[k]&&count[k]>0){
+   // split children by gender when sons+daughters together shown as separate rows
+   rows.push({key:k,label:label[k],count:count[k],share:merged[k]})}});
+ // fix rows that only got asaba under combined key
+ out.rows=rows.map(r=>({...r,per:div(r.share,F(r.count))}));
+ let chk=Z;out.rows.forEach(r=>chk=add(chk,r.share));
+ if(cmp(chk,ONE)!==0){out.unsupported='تعذر إكمال الحساب لهذه المجموعة من الورثة (مجموع الأنصبة '+chk.n+'/'+chk.d+'): استشر دار الإفتاء أو المحكمة';out.rows=[]}
+ if(hasMushtaraka(H,W,m,mb,ms,fb,fs,f,hasDesc)){notes.push('مسألة المشتركة: الأشقاء لا يرثون هنا لأن الفروض استغرقت التركة، وهذا هو الرأي الحنفي المعمول به في المحاكم المصرية. بعض المذاهب (المالكية والشافعية) تشركهم مع الإخوة لأم في الثلث. استشر دار الإفتاء.')}
+ return out;
+}
+function hasMushtaraka(H,W,m,mb,ms,fb,fs,f,hd){return (H||W)&&m&&(mb+ms)>=2&&(fb)&&!f&&!hd}
+function fmt(a){return a.n===0?'0':(a.d===1?String(a.n):a.n+'/'+a.d)}
+if(typeof module!=='undefined')module.exports={inherit,F,fmt,val};
+
+const KEYS=["h", "w", "s", "d", "gs", "gd", "f", "m", "gf", "gmm", "gmp", "fb", "fs", "pb", "ps", "mb", "ms", "fnep", "pnep", "fun", "pun", "fco", "pco"];
+function c(){const h={};KEYS.forEach(k=>h[k]=+document.getElementById(k).value||0);
+let T=+$("t").value||0,deb=+$("funeral").value||0,net=Math.max(0,T-deb),wl=Math.min(+$("will").value||0,net/3);let dist=net-wl;
+const o=inherit(h),r=$("r");
+if(o.unsupported){r.innerHTML="<b>لا يمكن الحساب هنا:</b> "+o.unsupported;return}
+let html="التركة: "+f(T)+" ج"+(deb?"، بعد التجهيز والديون: "+f(net)+" ج":"")+(wl?"، بعد الوصية: "+f(dist)+" ج":"")+"<table><tr><th>الوارث</th><th>العدد</th><th>النصيب</th><th>المبلغ</th><th>للفرد</th></tr>";
+o.rows.forEach(x=>{html+="<tr><td>"+x.label+"</td><td>"+f(x.count)+"</td><td>"+fmt(x.share)+"</td><td>"+f(val(x.share)*dist)+"</td><td>"+f(val(x.per)*dist)+"</td></tr>"});
+html+="</table>";if(o.mode=="awl")html+="<div class='tag'>حالة عول</div>";if(o.mode=="radd")html+="<div class='tag'>حالة رد</div>";
+o.notes.forEach(n=>html+="<div class='note'>• "+n+"</div>");r.innerHTML=html}
+c()
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script></body></html>
